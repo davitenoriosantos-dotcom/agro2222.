@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Forte & Sustentável</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🌱 Agro Forte</div>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#clima">Clima</a></li>
+        <li><a href="#quizzes">Quizzes</a></li>
+      </ul>
+      <button id="toggleDark" class="btn-toggle">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Agro Forte e Sustentável</h1>
+    <p>Alimentando o presente, preservando o futuro.</p>
+    <a href="#quizzes" class="btn">Teste seus conhecimentos</a>
+  </section>
+
+  <section id="sobre" class="section">
+    <h2>Sobre o Agro Sustentável</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🌾 Agricultura</h3>
+        <p>Práticas que aumentam a produtividade sem degradar o solo, usando rotação de culturas, consórcio e manejo integrado.</p>
+      </div>
+      <div class="card">
+        <h3>🍎 Alimentos</h3>
+        <p>Produção de alimentos saudáveis, orgânicos e com menor impacto ambiental, garantindo segurança alimentar.</p>
+      </div>
+      <div class="card">
+        <h3>♻️ Sustentabilidade</h3>
+        <p>Preservação da biodiversidade, economia de água, redução de agrotóxicos e sequestro de carbono.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="clima" class="section">
+    <h2>🌡️ Temperatura em Tempo Real</h2>
+    <div class="weather">
+      <p id="location">Detectando localização...</p>
+      <p id="temperature" class="temp">— °C</p>
+      <p id="condition">—</p>
+    </div>
+  </section>
+
+  <section id="quizzes" class="section">
+    <h2>🧠 Teste seus Conhecimentos (5 Quizzes)</h2>
+    <div class="quiz-container" id="quiz-container">
+      <!-- Os quizzes serão carregados via JS -->
+    </div>
+  </section>
+
+  <footer>
+    <p>Feito com ❤️ para um Agro mais Forte e Sustentável • GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
